@@ -883,6 +883,7 @@ h1 { margin: 0 0 14px; max-width: 900px; font-size: clamp(3rem, 6vw, 5.25rem); }
 .paper-list li:nth-child(even) { background: rgba(255, 255, 255, .02); }
 .paper-title { display: block; color: var(--ink); font-weight: 720; }
 .paper-authors { display: block; margin-top: 5px; color: var(--muted); font-size: .84rem; line-height: 1.5; }
+.paper-summary { display: block; margin-top: 5px; color: var(--ink-soft); font-size: .88rem; line-height: 1.55; }
 
 footer {
   padding: 34px 0 22px;
